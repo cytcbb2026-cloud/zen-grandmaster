@@ -1,0 +1,10 @@
+{
+  "name": "身心灵大宗师",
+  "short_name": "赛博禅师",
+  "description": "口袋里的赛博禅师——白天是正念向导，迷茫时是命理师与易经师。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f0e0c",
+  "theme_color": "#d4af37",
+  "orientation": "portrait"
+}
